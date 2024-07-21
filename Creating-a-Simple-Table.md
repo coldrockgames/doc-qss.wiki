@@ -118,3 +118,5 @@ GO
 
 ```
 </details>
+
+In the next example, [[Creating Foreign Keys]], we will remove the `ISOCOUNTRY` column and instead generate a foreign key to a table named ISOCOUNTRY and the ACCOUNT table shall only hold the id of the country.
