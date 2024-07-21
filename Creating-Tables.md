@@ -51,7 +51,7 @@ You define a data column with the `fk:` command.\
 * It is thinkable, that you have some special requirements for the foreign key, like being nullable (optional) or having a specific default connection, so qss allows _the same syntax_ for `fk:` commands as it does for `c:` commands:
   * `qss mssql Customer c:name,nvarchar(64),nn c:birthday,datetime,n fk:address,bigint,n,1` is a valid foreign key definition of an optional foreign key (nullable), with default value 1
 
-Next step is to give qss orders of which tables to join in the _Select_ Procedures, it generates. This is done by the `j:` (Join) command and explained in detail in [[CRUD Stored Procedures]]
+Next step is to give qss orders of which tables to join in the _Select_ Procedures, it generates. This is done by the `j:` (Join) command and explained in detail in [[CRUD Stored Procedures]].
 
 Finally, the switches. There are currently only two switches, which can speed up object creation, depending on your personal work style.
 * `-clip` will not only generate the .sql file but will also push the entire generated text to the clipboard, so can directly to a `Ctrl-V` in your database studio, if you have it already open and want to create the objects on-the-fly
