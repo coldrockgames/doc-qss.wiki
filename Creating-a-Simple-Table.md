@@ -65,7 +65,7 @@ GO
 </details>
 
 <details>
-  <summary>View default triggers generated</summary>
+  <summary>View the default triggers generated</summary>
 
 ```sql
 CREATE OR ALTER TRIGGER [TRG_BI_ACCOUNT] ON ACCOUNT INSTEAD OF INSERT AS
