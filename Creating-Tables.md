@@ -1,4 +1,4 @@
-# qss Arguments
+# qss Table Arguments
 
 To create a table script (including triggers, constraints, indices, primary key sequences and stored procedures), you need to understand the command line arguments, qss offers.
 
