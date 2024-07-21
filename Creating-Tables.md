@@ -10,7 +10,7 @@ Wow, well that's complicated, isn't it?
 
 * You always start with `qss ` followed by the db system (either `mssql` or `mysql`) followed by the table name, you want to create.
 
-`qss mssql Customer` - will create the `Customer` table in MSSQL syntax
+`qss mssql Customer` - will create the `Customer` table in MSSQL syntax.\
 `qss mysql Customer` - will do the same, but for mysql.
 
 So far, so easy.
