@@ -1,4 +1,5 @@
-As described in , there are six possible actions:
+As described in [Naming Conventions](https://github.com/Grisgram/qss/wiki/Naming-Conventions#naming-conventions-for-triggers), there are six possible actions:
+
 BI - Before Insert
 BU - Before Update
 BD - Before Delete
