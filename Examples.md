@@ -7,7 +7,7 @@ I do not post both versions (MSSQL and MYSQL) here, the examples show the MSSQL 
 |Example|Short Description|
 |---|---|
 |[[Creating a Simple Table]]|A table with some columns, no keys, no SPs|
-|[[Creating Foreign Keys]]A table with a foreign key and CRUD SPs|
+|[[Creating Foreign Keys]]|A table with a foreign key and CRUD SPs|
 |[[Creating Joins]]|A table with SPs joining a foreign table|
 |[[Creating all Triggers]]|All default triggers|
 |[[Creating all SPs]]|All default SPs|
