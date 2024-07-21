@@ -1,6 +1,6 @@
 Time to get closer to your scripts.
 
-qss can offer you such a simple interface, when it takes some _assumptions_. Not allowing to adapt these is one of the reasons, why qss can create such consistent scripts without a live-connection to the database.
+qss can offer you such a simple interface only, when it takes some _assumptions_. Not allowing to adapt these is one of the reasons, why qss can create such consistent scripts without a live-connection to the database.
 
 These are the naming conventions used by qss.
 
