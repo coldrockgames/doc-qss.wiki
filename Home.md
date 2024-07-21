@@ -5,6 +5,7 @@
 * `qss` is a simple command line utility, made for scripting your database objects. There's no UI, there's no installer.
 * Just put the qss.exe in any folder, where your `PATH` variable points to (when you are a developer, you will likely already have some kind of "Tools" folder in place on your machine)
 * qss is a standalone exe, it is really just this one single file
+* It's completely offline, no hidden communications, no "phone home"
 
 ## Documentation
 When you launch css in your terminal application without any arguments, it will print a detailled help information on the screen.
