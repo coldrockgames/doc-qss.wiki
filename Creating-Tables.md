@@ -6,7 +6,7 @@ To create a table script (including triggers, constraints, indices, primary key 
 
 Wow, well that's complicated, isn't it?
 
-Nope. It isn't. Let's take a closer look:
+**Nope. It isn't. Let's take a closer look:**
 
 * You always start with `qss ` followed by the db system (either `mssql` or `mysql`) followed by the table name, you want to create.
 
@@ -15,4 +15,4 @@ Nope. It isn't. Let's take a closer look:
 
 So far, so easy.
 
-After that, you tell qss, which stored procedures and triggers you want to have. The details for each of those can be found in [[Stored Procedures]] and [[Triggers]].
+After that, you tell qss, which stored procedures and triggers you want to have. The details for each of those can be found in [[CRUD Stored Procedures]] and [[Triggers]].
