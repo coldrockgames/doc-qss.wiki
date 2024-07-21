@@ -2,7 +2,7 @@
 
 ### About qss
 * [[Supported Databases]]
-* [[Data Modelling]]
+* [[Data Modelling (Data Theory)]]
 * [[Naming Conventions]]
 
 ### Using qss
