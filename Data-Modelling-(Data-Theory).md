@@ -1,4 +1,4 @@
-A data model is only so good as it's naming conventions.
+A data model is only so good as its naming conventions and consistency.
 
 I have administered databases (Oracle, SQL Server, mysql and some other more exotic database systems) for over 20 years in my developer life time and I have seen many data models, the good, the bad and the ugly. Unfortunately, the majority were settled in the latter two categories.\
 Most of the worst models I have seen were in close-to-web systems, mostly in mysql. Created by people who never "learned" data modelling, who saw a database as "just a thing to put data in tables", and all their wisdom came from stackoverflow.
@@ -23,4 +23,7 @@ I tried to increase my skills in data modelling from the good models I have seen
 Stored Procedures are a heavily underrated feature of databases, and the main reasons, why many people do not use them, is, that they simply do not know the _how_ and the _why_.
 
 First of all, a database has something, that is called an _execution plan_. For each and every query it executes, it will create such a plan, by splitting the query into parts, looking at the _where_ clause, checking for available indices and preparing internal structures to execute the query as-performent-as-possible.
+With every query executed, the database generates "table statistics", which is an internal hint-system for the way, which execution plan to use. Simple put, this is more-or-less like a counter-system, where the most-often used queries (and where clauses) get a higher priority, than the rarely ones used. So, the more you work in the database, the more queries you execute, some queries will land on top of the often-used-list, and might therefore change the execution plans for other queries.
+
+To avoid this, you can tell the database, that some queries shall be excluded from counting up the statistics. qss takes care of that and excludes the insert and update triggers from the statistics, so that they can not interfere with the statistics of the stored procedures.
 
