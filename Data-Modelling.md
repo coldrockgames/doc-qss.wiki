@@ -18,3 +18,9 @@ I tried to increase my skills in data modelling from the good models I have seen
 * Manipulation-safe Insert and Update Triggers for each table, ensuring that no one can fake a different user as creator of a record and no way to fake modification timestamps
 * Especially on MSSQL, SP's and triggers are designed to not interfere with table statistics and execution plan swaps
 * You retain full control of all generated source code, as qss does not need a direct database connection. It just generates scripts. So you can modify them at will before executing them against your database.
+
+## Why Stored Procedures? (Security thoughts)
+Stored Procedures are a heavily underrated feature of databases, and the main reasons, why many people do not use them, is, that they simply do not know the _how_ and the _why_.
+
+First of all, a database has something, that is called an _execution plan_. For each and every query it executes, it will create such a plan, by splitting the query into parts, looking at the _where_ clause, checking for available indices and preparing internal structures to execute the query as-performent-as-possible.
+
