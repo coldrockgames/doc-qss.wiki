@@ -11,4 +11,4 @@ These are the naming conventions used by qss.
   * The PK is the top-most column
   * Followed by all FKs
   * Followed by your custom data fields
-  * Followed by the 5 standard columns
+  * Followed by [[The Five Standard Columns]]
