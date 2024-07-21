@@ -39,7 +39,7 @@ GO
 A simple skeleton, with all the boilerplate code written for you.
 
 > [!NOTE]
-> `mysql` does not support default values for procedure arguments. qss will not raise an error, but it will silently ignore the default value.\
+> `mysql` does not support default values for procedure arguments. qss will not raise an error, but it will silently ignore the default value.
 
 Running the same command for mysql, results in this procedure to be generated:
 ```mysql
