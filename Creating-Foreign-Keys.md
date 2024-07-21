@@ -220,4 +220,6 @@ GO
 ```
 </details>
 
+---
+
 Do you start to see, how much work `qss` can do for you? It's time, we start [[Creating Joins]] and some select-procedures, because qss does not only create your database objects, it also creates all the procedures you need for your CRUD operations.
