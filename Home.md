@@ -8,7 +8,7 @@
 * It's completely offline, no hidden communications, no "phone home"
 
 ## Documentation
-When you launch css in your terminal application without any arguments, it will print a detailled help information on the screen.
+When you launch `qss` in your terminal application without any arguments, it will print a detailled help information on the screen.
 
 However, there are more detailled informations available in this wiki, make sure you take a look.
 
