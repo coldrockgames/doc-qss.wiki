@@ -10,6 +10,7 @@ Again, we skip the source code of the table, constraints and even procedures her
 <details>
   <summary>View the _insert trigger_ generated</summary>
 
+\
 This trigger ignores all attempts to write unwanted values into the five standard columns by simply ignoring, what you send. It makes sure, VALID contains only 0 and 1 and the other four columns are filled with real data from the current connection.
 
 ```sql
