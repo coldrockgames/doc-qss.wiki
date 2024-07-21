@@ -9,7 +9,7 @@ qss mssql MyTable sp:*            // Similar to sp:crud. Creates all SPs
 ## Joining Lookup Tables in your Select Procedures
 As qss does not need an active connection to a database, it can not query the sysobjects of the database to perform a realtime analysis of the stored objects. This would end up in a mess and put a big responsibility on your shoulders, as the script generation would become dependant on the existance of objects in the db and you have to choose the right order of tables when running qss.
 
-To keep this away from you, you can simply tell qss, which tables and columns it shall join in your _Get..._ procedures.
+To keep this away from you, you can simply tell qss, which tables and columns it shall join in your _Get..._ procedures. qss will trust you, that these columns indeed exist in the joined tables (or will exist at the time, the generated script is executed).
 
 Here are some examples, imagine the table CUSTOMER has a foreign key to the table ADDRESS and the table NOTE
 ```
