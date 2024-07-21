@@ -6,6 +6,8 @@ The command line is _almost_ the same as before, but we add the `sp:r` (r of cru
 
 We skip the create table, the indices, the constraints and the triggers here, they are identical to the previous example, instead, we take a look at each stored procedure generated for us, just because we added `sp:r` to the command line:
 
+<details>
+  <summary>View the create `GetAll` procedure</summary>
 
 ```sql
 CREATE OR ALTER PROCEDURE [AccountGetAll] ( 
@@ -34,7 +36,13 @@ BEGIN
 
 END
 GO
+```
+</details>
 
+<details>
+  <summary>View the `GetByAccountID` procedure</summary>
+
+```sql
 CREATE OR ALTER PROCEDURE [AccountGetByAccountID] ( 
 	@ACCOUNTID	BIGINT,
 	@VALID			SMALLINT = 1
@@ -63,7 +71,13 @@ BEGIN
 
 END
 GO
+```
+</details>
 
+<details>
+  <summary>View the `GetByIsocountryID` procedure</summary>
+
+```sql
 CREATE OR ALTER PROCEDURE [AccountGetByIsocountryID] ( 
 	@ISOCOUNTRYID	BIGINT,
 	@VALID			SMALLINT = 1
@@ -93,3 +107,9 @@ BEGIN
 END
 GO
 ```
+</details>
+
+---
+
+Great?\
+Great!
