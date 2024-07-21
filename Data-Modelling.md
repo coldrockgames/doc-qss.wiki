@@ -1,7 +1,7 @@
 A data model is only so good as it's naming conventions.
 
 I have administered databases (Oracle, SQL Server, mysql and some other more exotic database systems) for over 20 years in my developer life time and I have seen many data models, the good, the bad and the ugly. Unfortunately, the majority were settled in the latter two categories.\
-Most of the worst models I have seen were in close-to-web systems, mostly in mysql. Created by people who never "learned" data modelling, who saw a database as "just a thing to put data in tables".
+Most of the worst models I have seen were in close-to-web systems, mostly in mysql. Created by people who never "learned" data modelling, who saw a database as "just a thing to put data in tables", and all their wisdom came from stackoverflow.
 
 The by far worst justification for bad modelling or totally missing indexing on a database were sentences like "today's computers are by far fast enough, that's no longer necessary today". Those people could not be more wrong.\
 The worst type of people I met where those, who thought, that they know, how it's done, but they did not. In addition they were very resistent and self-confident and didn't see a need to improve. When it comes to databases and when you work in a team, you will very likely not have to wait too long until you find yourself engaged with any of the topics and types of persons, I mentioned here.
