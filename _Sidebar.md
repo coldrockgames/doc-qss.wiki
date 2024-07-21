@@ -12,7 +12,8 @@
     * [[CRUD Stored Procedures]]
 * [[Creating Stored Procedures]]
 
-### Some Examples
+### Examples
+* [[Examples]]
 * [[Creating a Simple Table]]
 * [[Creating Foreign Keys]]
 * [[Creating Joins]]
