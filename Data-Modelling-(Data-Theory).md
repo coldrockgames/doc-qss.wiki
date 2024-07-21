@@ -48,6 +48,10 @@ This is, where stored procedures jump in:
 This way, I can give you the password of my db-user on my api-server and you could cause me no harm with it. Because you can only execute the stored procedures I have defined.
 Critical stored procedures (admin-sps) are stored in a different catalog, where this api user has no access to. So, all you can do is, query the data you could also query through api calls. Hacking is useless.
 
+This image is a real screenshot of the permissions of my api-user on my web server. It shall look like this. If you have the password, you can not do _anything_.
+![image](https://github.com/user-attachments/assets/fc7e45fa-169d-4a52-ad6c-140909cdaa56)
+
+
 Every time I read something about a big data breach and "so much data stolen", I want to cry out loudly. I take any bet, that (most) of those databases were SELECTed with dynamic sqls, from poorly secured databases, made by the wrong people. Sure, there are some serious hacks, where admin-passwords have been compromised. You can't do much about that. If they have admin rights, they have all rights.
 
 
