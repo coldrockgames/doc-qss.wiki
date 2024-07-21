@@ -1,4 +1,4 @@
-In this example, [[Creating Foreign Keys]], we will remove the `ISOCOUNTRY` column from the ACCOUNT table of the first example and instead generate a foreign key to a table named ISOCOUNTRY and the ACCOUNT table shall only hold the id of the country.
+In this example we will remove the `ISOCOUNTRY` column from the ACCOUNT table of the first example and instead generate a foreign key to a table named ISOCOUNTRY and the ACCOUNT table shall only hold the id of the country.
 
 For the call, we just removed the last column and instead used a `fk:` command:
 
