@@ -8,7 +8,7 @@ The worst type of people I met where those, who thought, that they know, how it'
 
 I tried to increase my skills in data modelling from the good models I have seen, and qss will create, what I call a "manipulation-safe, robust and cleanly named" model for you.
 
-### What qss covers for you, when creating sql scripts
+### What qss covers, when creating sql scripts
 * A clear naming convention, free of typos and style-changes between tables
 * A clear primary key system, consistent through your entire database
 * A clear foreign key system, consistent through your entire database
