@@ -24,12 +24,6 @@ qss can offer you such a simple interface only, when it makes some _assumptions_
 * So, the before-insert trigger for the CUSTOMER table is named `TRG_BI_CUSTOMER`
 
 ## Naming Conventions for Stored Procedures - MSSQL
-* Stored Procedures are named `<table><command>[By<column>]`
-* Command is one of `Get` (= select), `Insert`, `Update`, `Delete`
-* Column (for `Get` Procedures only) is the filter column or `All` for the "SELECT *" procedure
-
-To make this a bit more clear, here are some examples, it's really simple:
-
 Imagine a table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `NOTE`.\You will get these procedures:
 
 |Procedure|What it does|
@@ -42,6 +36,22 @@ Imagine a table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `N
 |CustomerGetByAddressID|Select all customers with a specific address|
 |CustomerGetByNoteID|Select all customers with a specific note|
 |CustomerGetByAddressIDNoteID|Select all customers with a specific address and note|
+
+## Naming Conventions for Stored Procedures - MYSQL
+Again, imagine the same table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `NOTE`.\You will get these procedures:
+
+|Procedure|What it does|
+|---|---|
+|customer_insert|Create a customer|
+|customer_update|Update a customer|
+|customer_delete|Delete a customer|
+|customer_getall|Select the entire table|
+|customer_getby_customerid|Select by PK|
+|customer_getby_addressid|Select all customers with a specific address|
+|customer_getby_noteid|Select all customers with a specific note|
+|customer_getby_addressid_noteid|Select all customers with a specific address and note|
+
+---
 
 All these procedures are generated automatically for you. When it comes to foreign keys, qss will generate:
 * One SP for each foreign key
