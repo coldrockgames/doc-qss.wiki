@@ -4,7 +4,8 @@ I have administered databases (Oracle, SQL Server, mysql and some other more exo
 Most of the worst models I have seen were in close-to-web systems, mostly in mysql. Created by people who never "learned" data modelling, who saw a database as "just a thing to put data in tables", and all their wisdom came from stackoverflow.
 
 The by far worst justification for bad modelling or totally missing indexing on a database were sentences like "today's computers are by far fast enough, that's no longer necessary today". Those people could not be more wrong.\
-The worst type of people I met where those, who thought, that they know, how it's done, but they did not. In addition they were very resistent and self-confident and didn't see a need to improve. When it comes to databases and when you work in a team, you will very likely not have to wait too long until you find yourself engaged with any of the topics and types of persons, I mentioned here.
+Those data models work in tiny playground databases with a few million records, yes, but even those can be improved. I come from an enterprise world, working in databases of hundreds of Terabytes, some even in the Petabyte range, and in such systems, you enter a totally different world.\
+The good thing is, those rules, that apply to huge enterprise databases, _also apply to small databases with only a few hundred Megabytes_. So, why not use a robust architecture? There is no reason, to _not_ do it.
 
 I tried to increase my skills in data modelling from the good models I have seen, and qss will create, what I call a "manipulation-safe, robust and cleanly named" model for you.
 
