@@ -23,7 +23,33 @@ I tried to increase my skills in data modelling from the good models I have seen
 Stored Procedures are a heavily underrated feature of databases, and the main reasons, why many people do not use them, is, that they simply do not know the _how_ and the _why_.
 
 First of all, a database has something, that is called an _execution plan_. For each and every query it executes, it will create such a plan, by splitting the query into parts, looking at the _where_ clause, checking for available indices and preparing internal structures to execute the query as-performent-as-possible.
-With every query executed, the database generates "table statistics", which is an internal hint-system for the way, which execution plan to use. Simple put, this is more-or-less like a counter-system, where the most-often used queries (and where clauses) get a higher priority, than the rarely ones used. So, the more you work in the database, the more queries you execute, some queries will land on top of the often-used-list, and might therefore change the execution plans for other queries.
+With every query executed, the database generates "table statistics", which is an internal hint-system for a way to decide, which execution plan to use. Simply put, this is more-or-less like a counter-system, where the most-often used queries (and _where_ clauses) get a higher priority, than the rarely ones used. So, the more you work in the database, the more queries you execute, some queries will land on top of the often-used-list, and might therefore change the execution plans for other queries.
 
-To avoid this, you can tell the database, that some queries shall be excluded from counting up the statistics. qss takes care of that and excludes the insert and update triggers from the statistics, so that they can not interfere with the statistics of the stored procedures.
+To avoid this, you can tell the database, that some queries shall be excluded from counting up the statistics. qss takes care of that and excludes the insert and update triggers from the statistics, so that they can not interfere with the statistics of the stored procedures.\
+If you don't do this, you might see a change in the database one day, where a query, that ran stable for months in a few milliseconds, suddenly takes 3 seconds to complete. Then you had a swap of the execution and you either need to force a specific plan for this query or reset the statistics (you don't want to do that). 
 
+So, a database is _way more_ than a "self-storage" for your data.
+
+### Design your Database Interface
+When you create a class in your code, which methods do you write? 
+* Do you create one method for each task, the class can accomplish?
+* Or do you create one "do_something" method, which takes any script code as argument and executes it blindly? (I do not know, which level of madness one must reach, to answer this with a "yes", but exactly that's the point: You would NEVER do that!)
+* Do you make only those methods public, the user of your class shall be able to invoke, or do you "make all public"?
+
+So, if you (hopefully) answered "Yes" to the first and third question and a big "NO" to the second, then let me ask you one follow-up question:
+* Why on earth would you then allow on your database, that "any sql script can be executed blindly"? Why _should_ you use dynamic sql then? Because this is exactly, what the second option above is: "Allow any code to be executed any time blindly". 
+
+This is, where stored procedures jump in:
+* By declaring one stored procedure for each task, you database can accomplish, you create something like your "db-class-interface". Only procedures, that exist, can be executed, not "any wild sql code"
+* And here we have our biggest security-plus with stored procedures:
+> [!TIP]
+> You can revoke the db-user from your webserver the right to execute SQL! The only permission this user has, is to execute a stored procedure.
+
+This way, I can give you the password of my db-user on my api-server and you could cause me no harm with it. Because you can only execute the stored procedures I have defined.
+Critical stored procedures (admin-sps) are stored in a different catalog, where this api user has no access to. So, all you can do is, query the data you could also query through api calls. Hacking is useless.
+
+
+### Advantages with Stored Procedures
+* In contrast to dynamic sql (that is, when your php scripts just execute some _SELECT_ statements directly from the php source code), a stored procedure is pre-compiled on the server and executes faster.
+* Dynamic SQL can be "prepared" to some extent too, but especially in the web environment, this is true only for the current session. So with 1000 users on your server, you still face 1000 compiles, as it's prepared client-side, not server-side (from the point-of-view of the database, your web server is "client-side", and only the db is "server-side").
+* 
