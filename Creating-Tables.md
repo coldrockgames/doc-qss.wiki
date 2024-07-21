@@ -39,7 +39,7 @@ You define a data column with the `c:` command.\
   * Put any value as default, exactly as the db wants it. Examples:
     * `c:counter,int,nn,0`
     * `c:name,nvarchar(64),nn,'NewCustomer'`
-    * If you need a blank character in your default of a string column, don't forget, that you are working with a CLI tool and put the entire `c:` in qutoes:
+    * If you need a blank character in your default of a string column, don't forget, that you are working with a CLI tool and put the entire `c:` in quotes:
     * `"c:name,nvarchar(64),nn,'Hello World'"`
 
 After your data columns, you define the Foreign Keys, your table shall have:
@@ -48,3 +48,16 @@ After your data columns, you define the Foreign Keys, your table shall have:
 
 You define a data column with the `fk:` command.\
 * Just supply the table name, where the key shall point to. Due to the [[Naming Conventions]], qss knows exactly, how the key is named and where to put it in the CREATE statement. This is one of the points, where the naming scheme shines.
+* It is thinkable, that you have some special requirements for the foreign key, like being nullable (optional) or having a specific default connection, so qss allows _the same syntax_ for `fk:` commands as it does for `c:` commands:
+  * `qss mssql Customer c:name,nvarchar(64),nn c:birthday,datetime,n fk:address,bigint,n,1` is a valid foreign key definition of an optional foreign key (nullable), with default value 1
+
+Next step is to give qss orders of which tables to join in the _Select_ Procedures, it generates. This is done by the `j:` (Join) command and explained in detail in [[CRUD Stored Procedures]]
+
+Finally, the switches. There are currently only two switches, which can speed up object creation, depending on your personal work style.
+* `-clip` will not only generate the .sql file but will also push the entire generated text to the clipboard, so can directly to a `Ctrl-V` in your database studio, if you have it already open and want to create the objects on-the-fly
+* `-clipx` is the way, to have the script _only in the clipboard_, without any file being generated.
+
+That's it.
+
+I hope, with these explanations, the command line is a bit less spooky.\
+I recommend, that you just play around a bit with it, you will see, that you get the grip within a few minutes. As soon as you have understood the command line, qss will save you hours in data modelling!
