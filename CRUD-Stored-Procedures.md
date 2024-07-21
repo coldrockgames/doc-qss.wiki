@@ -13,7 +13,7 @@ To keep this away from you, you can simply tell qss, which tables and columns it
 
 Here are some examples, imagine the table CUSTOMER has a foreign key to the table ADDRESS and the table NOTE
 ```
-qss mssql Customer sp:* j:address.street,address.city  // Joins the columns "street" and "city" from the adress table
+qss mssql Customer sp:* j:address.street,address.city  // Joins the "street" and "city" from the adress table
 qss mssql Customer sp:* j:address.city,note.text       // Joins the city and notes text
 ```
 
@@ -23,4 +23,4 @@ You see, each join follows the scheme `table.column`. You can combine any number
 > As this is a command line tool, every character matters, this is especially true for `blank characters`!\
 > DO NOT USE ANY BLANKS in your joins!\
 > `Correct:  j:table1.column1,table2.column2`\
-> `Wrong  :  j:table1.column1, table2.column2` (this results in two seperate arguments and will cause an error!)
+> `Wrong:    j:table1.column1, table2.column2` (this results in two seperate arguments and will cause an error!)
