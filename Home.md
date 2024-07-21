@@ -18,7 +18,7 @@ However, there are more detailled informations available in this wiki, make sure
 * [[Naming Conventions]]
 
 ### Using qss
-* [[Creating Tables and Triggers]]
+* [[Creating Tables]]
     * [[The Five Standard Columns]]
     * [[Triggers]]
     * [[CRUD Stored Procedures]]
