@@ -67,8 +67,8 @@ This is also done through the `fk:` command, by adding a `*` to the column name,
 
 `fk:parent*,bigint,n`
 
-For simplicity of this example, lets imagine you want to design something like the directory structure of your harddisk and the table is named FOLDER.\
-by writing `parent*` as column name of the FK, qss will generate this column as `PARENTFOLDERID`. It takes your prefix (parent), and adds the own PK of the table (FOLDERID) to it.
+For simplicity of this example, lets imagine you want to design something like the directory structure of your hard disk and the table is named FOLDER.\
+by writing `parent*` as column name of the FK, qss will generate this column as `PARENTFOLDERID`. It takes your prefix (PARENT), and adds the own PK of the table (FOLDERID) to it.
 
 It's worth to note, that you are free, _where_ you place the `*` character. Setting it to `fk:*parent` would result in `FOLDERIDPARENT` to be created. It's up to you.
 
