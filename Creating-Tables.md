@@ -75,11 +75,22 @@ It's worth to note, that you are free, _where_ you place the `*` character. Sett
 This column will then be a foreign key pointing to itself, the `PARENTFOLDERID` will point to the `FOLDER` table.\
 In addition to that, qss will now generate a `FolderGetRecursive` stored procedure, which executes a recursive query to select the entire hierarchy starting at a specific point (a `FOLDERPARENTID`) which you supply as first argument to the procedure. Supply `NULL` as parent id to retrieve the entire structure.
 
+### Multiple Foreign Keys to the same Table
+* There are situations, where you'd like to have multiple foreign keys pointing to the same table, like a `SenderUserID` and a `ReceiverUserID`, both pointing to the `USER` table.
+
+Due to the strict naming convention, that a foreign key is named as the primary key of the table, it points to, we need a way to _prefix_ a foreign key. This is done with a `+` character:
+
+`fk:sender+user fk:receiver+user` will create the two foreign keys mentioned above.\
+The same syntax (`sender+table`) also works for joins, see the next chapter.
+
 ### Adding Joins for Select Procedures
 * Next step is to give qss orders of which tables to join in the _Select_ Procedures, it generates. This is done by the `j:` (Join) command and explained in detail in [[CRUD Stored Procedures]].
 
 The sort form is:
 * `j:table.column`, like `j:folder.name` will join the folder tables' _name_ column in all queries of tables that have a foreign key to the FOLDER table.
+
+The `j:` command also supports the multiple key system from the `fk:` command.\
+`j:sender+user.name` will join the name column from the USER table, where the SENDERUSERID points to.
 
 ### Additional Switches
 * Finally, the switches. There are currently only two switches, which can speed up object creation, depending on your personal work style.
