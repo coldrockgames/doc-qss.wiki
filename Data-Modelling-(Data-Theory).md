@@ -26,7 +26,7 @@ First of all, a database has something, that is called an _execution plan_. For 
 With every query executed, the database generates "table statistics", which is an internal hint-system for a way to decide, which execution plan to use. Simply put, this is more-or-less like a counting-system, where the most-often used queries (and _where_ clauses) get a higher priority, than the rarely ones used. So, the more you work in the database, the more queries you execute, some queries will land on top of the often-used-list, and might therefore change the execution plans for other queries.
 
 To avoid this, you can tell the database, that some queries shall be excluded from counting up the statistics. qss takes care of that and excludes the insert and update triggers from the statistics, so that they can not interfere with the statistics of the stored procedures.\
-If you don't do this, you might see a change in the database one day, where a query, that ran stable for months in a few milliseconds, suddenly takes 3 seconds to complete. Then you had a swap of the execution and you either need to force a specific plan for this query or reset the statistics (you don't want to do that). 
+If you don't do this, you might see a change in the database one day, where a query, that ran stable for months in a few milliseconds, suddenly takes 3 seconds to complete. Then you had a swap of the execution plan and you either need to force a specific plan for this query or reset the statistics (you don't want to do that). 
 
 So, a database is _way more_ than a "self-storage" for your data.
 
