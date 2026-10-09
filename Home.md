@@ -1,7 +1,7 @@
 # Welcome!
 
 ## Prerequisites to run qss
-* You need `.net8` installed on your computer ([Download from Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet/8.0))
+* You need `.net10` installed on your computer ([Download from Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet/10.0))
 * `qss` is a simple command line utility, made for scripting your database objects. There's no UI, there's no installer.
 * Just put the qss.exe in any folder, where your `PATH` variable points to (when you are a developer, you will likely already have some kind of "Tools" folder in place on your machine)
 * qss is a standalone exe, it is really just this one single file
