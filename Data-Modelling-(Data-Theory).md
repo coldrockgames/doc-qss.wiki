@@ -22,7 +22,7 @@ I tried to increase my skills in data modelling from the good models I have seen
 ## Why Stored Procedures? (Security thoughts)
 Stored Procedures are a heavily underrated feature of databases, and the main reasons, why many people do not use them, is, that they simply do not know the _how_ and the _why_.
 
-First of all, a database has something, that is called an _execution plan_. For each and every query it executes, it will create such a plan, by splitting the query into parts, looking at the _where_ clause, checking for available indices and preparing internal structures to execute the query as-performent-as-possible.
+First of all, a database has something, that is called an _execution plan_. For each and every query it executes, it will create such a plan, by splitting the query into parts, looking at the _where_ clause, checking for available indices and preparing internal structures to execute the query as-performant-as-possible.
 With every query executed, the database generates "table statistics", which is an internal hint-system for a way to decide, which execution plan to use. Simply put, this is more-or-less like a counting-system, where the most-often used queries (and _where_ clauses) get a higher priority, than the rarely ones used. So, the more you work in the database, the more queries you execute, some queries will land on top of the often-used-list, and might therefore change the execution plans for other queries.
 
 To avoid this, you can tell the database, that some queries shall be excluded from counting up the statistics. qss takes care of that and excludes the insert and update triggers from the statistics, so that they can not interfere with the statistics of the stored procedures.\
