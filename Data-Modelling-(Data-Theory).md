@@ -5,7 +5,7 @@ Most of the worst models I have seen were in close-to-web systems, mostly in mys
 
 The by far worst justification for bad modelling or totally missing indexing on a database were sentences like "today's computers are by far fast enough, that's no longer necessary today". Those people could not be more wrong.\
 Those data models work in tiny playground databases with a few million records, yes, but even those can be improved. I come from an enterprise world, working in databases of hundreds of Terabytes, some even in the Petabyte range, and in such systems, you enter a totally different world.\
-The good thing is, those rules, that apply to huge enterprise databases, _also apply to small databases with only a few hundred Megabytes_. So, why not use a robust architecture? There is no reason, to _not_ do it.
+The good thing is, those rules, that apply to huge enterprise databases, _also apply to small databases with only a few hundred Megabytes_. So, why not use a robust architecture? There is no reason, _not_ to do it.
 
 I tried to increase my skills in data modelling from the good models I have seen, and qss will create, what I call a "manipulation-safe, robust and cleanly named" model for you.
 
