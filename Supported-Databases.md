@@ -1,4 +1,4 @@
-`qss` supports MSSQL and mysql databases.\
+`qss` supports **MSSQL** and **mysql** databases.\
 Support for SQLite is planned as a future feature, but it will have limited functionality, as SQLite does not offer a feature for stored procedures.
 
 The format conventions below shall give a peek at what to expect, when generating scripts for a database.
