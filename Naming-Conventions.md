@@ -24,7 +24,8 @@ qss can offer you such a simple interface only, when it makes some _assumptions_
 * So, the before-insert trigger for the CUSTOMER table is named `TRG_BI_CUSTOMER`
 
 ## Naming Conventions for Stored Procedures - MSSQL
-Imagine a table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `NOTE`.\You will get these procedures:
+Imagine a table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `NOTE`.\
+You will get these procedures:
 
 |Procedure|What it does|
 |---|---|
@@ -38,7 +39,8 @@ Imagine a table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `N
 |CustomerGetByAddressIDNoteID|Select all customers with a specific address and note|
 
 ## Naming Conventions for Stored Procedures - MYSQL
-Again, imagine the same table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `NOTE`.\You will get these procedures:
+Again, imagine the same table `CUSTOMER` with two foreign keys, one to `ADDRESS` and one to `NOTE`.\
+You will get these procedures:
 
 |Procedure|What it does|
 |---|---|
